@@ -1,0 +1,7 @@
+/.private/
+.DS_Store
+~$*
+*.doc
+*.docx
+*.pdf
+!/cv/cv.pdf

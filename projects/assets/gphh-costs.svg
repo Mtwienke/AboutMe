@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 492" role="img" aria-labelledby="title description">
+<title id="title">Electric fleet dispatch policy costs</title>
+<desc id="description">Mean cost relative to nearest-neighbor dispatch in 18 test configurations. The best shared policy beats the baseline in 12 configurations and is worse in six. The cost axis is logarithmic.</desc>
+<rect width="880" height="492" rx="12" fill="#ffffff" stroke="#d9e1e8"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="40" fill="#182b3b" font-size="25" font-weight="700" text-anchor="start">Electric fleet dispatch: policy costs</text>
+<text x="28" y="66" fill="#435466" font-size="16" font-weight="400" text-anchor="start">Mean cost relative to nearest neighbor · lower is better</text>
+<circle cx="34.00" cy="89" r="4.6" fill="#175d83"/>
+<text x="46" y="94" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">Tuned per configuration</text>
+<polygon points="257.00,83.40 262.60,89.00 257.00,94.60 251.40,89.00" fill="#a13659"/>
+<text x="269" y="94" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">Best shared policy</text>
+<line x1="438.00" y1="89.00" x2="461.00" y2="89.00" stroke="#435466" stroke-dasharray="4 3"/>
+<text x="470" y="94" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">Nearest-neighbor baseline</text>
+<line x1="440.00" y1="105.00" x2="440.00" y2="453.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="28" y="122" fill="#182b3b" font-size="18" font-weight="700" text-anchor="start">Paderborn</text>
+<text x="28" y="150" fill="#435466" font-size="14" font-weight="400" text-anchor="start">Fleet</text>
+<text x="68" y="150" fill="#435466" font-size="14" font-weight="400" text-anchor="start">Requests</text>
+<line x1="139.15" y1="158.00" x2="139.15" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="139.15" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">0.8×</text>
+<line x1="181.17" y1="158.00" x2="181.17" y2="420.00" stroke="#435466" stroke-dasharray="4 3"/>
+<text x="181.17" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">1×</text>
+<line x1="223.19" y1="158.00" x2="223.19" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="223.19" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">1.25×</text>
+<line x1="257.53" y1="158.00" x2="257.53" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="257.53" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">1.5×</text>
+<line x1="311.70" y1="158.00" x2="311.70" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="311.7" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">2×</text>
+<line x1="388.05" y1="158.00" x2="388.05" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="388.05" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">3×</text>
+<text x="34" y="176" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">2</text>
+<text x="73" y="176" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<line x1="170.04" y1="167.00" x2="168.42" y2="175.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="170.04" cy="167" r="4.6" fill="#175d83"/>
+<polygon points="168.42,169.40 174.02,175.00 168.42,180.60 162.82,175.00" fill="#a13659"/>
+<text x="34" y="205" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">2</text>
+<text x="73" y="205" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">50</text>
+<line x1="156.18" y1="196.00" x2="155.66" y2="204.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="156.18" cy="196" r="4.6" fill="#175d83"/>
+<polygon points="155.66,198.40 161.26,204.00 155.66,209.60 150.06,204.00" fill="#a13659"/>
+<text x="34" y="234" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">2</text>
+<text x="73" y="234" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">200</text>
+<line x1="160.58" y1="225.00" x2="143.00" y2="233.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="160.58" cy="225" r="4.6" fill="#175d83"/>
+<polygon points="143.00,227.40 148.60,233.00 143.00,238.60 137.40,233.00" fill="#a13659"/>
+<line x1="28.00" y1="243.00" x2="406.00" y2="243.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="34" y="263" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">5</text>
+<text x="73" y="263" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<line x1="185.73" y1="254.00" x2="180.91" y2="262.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="185.73" cy="254" r="4.6" fill="#175d83"/>
+<polygon points="180.91,256.40 186.51,262.00 180.91,267.60 175.31,262.00" fill="#a13659"/>
+<text x="34" y="292" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">5</text>
+<text x="73" y="292" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">50</text>
+<line x1="189.12" y1="283.00" x2="182.67" y2="291.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="189.12" cy="283" r="4.6" fill="#175d83"/>
+<polygon points="182.67,285.40 188.27,291.00 182.67,296.60 177.07,291.00" fill="#a13659"/>
+<text x="34" y="321" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">5</text>
+<text x="73" y="321" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">200</text>
+<line x1="186.06" y1="312.00" x2="147.37" y2="320.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="186.06" cy="312" r="4.6" fill="#175d83"/>
+<polygon points="147.37,314.40 152.97,320.00 147.37,325.60 141.77,320.00" fill="#a13659"/>
+<line x1="28.00" y1="330.00" x2="406.00" y2="330.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="34" y="350" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<text x="73" y="350" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<line x1="181.30" y1="341.00" x2="182.95" y2="349.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="181.30" cy="341" r="4.6" fill="#175d83"/>
+<polygon points="182.95,343.40 188.55,349.00 182.95,354.60 177.35,349.00" fill="#a13659"/>
+<text x="34" y="379" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<text x="73" y="379" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">50</text>
+<line x1="183.21" y1="370.00" x2="189.16" y2="378.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="183.21" cy="370" r="4.6" fill="#175d83"/>
+<polygon points="189.16,372.40 194.76,378.00 189.16,383.60 183.56,378.00" fill="#a13659"/>
+<text x="34" y="408" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<text x="73" y="408" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">200</text>
+<line x1="165.84" y1="399.00" x2="243.08" y2="407.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="165.84" cy="399" r="4.6" fill="#175d83"/>
+<polygon points="243.08,401.40 248.68,407.00 243.08,412.60 237.48,407.00" fill="#a13659"/>
+<text x="463" y="122" fill="#182b3b" font-size="18" font-weight="700" text-anchor="start">Höxter</text>
+<text x="463" y="150" fill="#435466" font-size="14" font-weight="400" text-anchor="start">Fleet</text>
+<text x="503" y="150" fill="#435466" font-size="14" font-weight="400" text-anchor="start">Requests</text>
+<line x1="574.15" y1="158.00" x2="574.15" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="574.15" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">0.8×</text>
+<line x1="616.17" y1="158.00" x2="616.17" y2="420.00" stroke="#435466" stroke-dasharray="4 3"/>
+<text x="616.17" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">1×</text>
+<line x1="658.19" y1="158.00" x2="658.19" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="658.19" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">1.25×</text>
+<line x1="692.53" y1="158.00" x2="692.53" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="692.53" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">1.5×</text>
+<line x1="746.70" y1="158.00" x2="746.70" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="746.7" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">2×</text>
+<line x1="823.05" y1="158.00" x2="823.05" y2="420.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="823.05" y="444" fill="#435466" font-size="13" font-weight="400" text-anchor="middle">3×</text>
+<text x="469" y="176" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">2</text>
+<text x="508" y="176" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<line x1="617.22" y1="167.00" x2="585.30" y2="175.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="617.22" cy="167" r="4.6" fill="#175d83"/>
+<polygon points="585.30,169.40 590.90,175.00 585.30,180.60 579.70,175.00" fill="#a13659"/>
+<text x="469" y="205" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">2</text>
+<text x="508" y="205" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">50</text>
+<line x1="584.68" y1="196.00" x2="584.68" y2="204.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="584.68" cy="196" r="4.6" fill="#175d83"/>
+<polygon points="584.68,198.40 590.28,204.00 584.68,209.60 579.08,204.00" fill="#a13659"/>
+<text x="469" y="234" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">2</text>
+<text x="508" y="234" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">200</text>
+<line x1="829.19" y1="225.00" x2="663.66" y2="233.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="829.19" cy="225" r="4.6" fill="#175d83"/>
+<polygon points="663.66,227.40 669.26,233.00 663.66,238.60 658.06,233.00" fill="#a13659"/>
+<line x1="463.00" y1="243.00" x2="841.00" y2="243.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="469" y="263" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">5</text>
+<text x="508" y="263" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<line x1="591.46" y1="254.00" x2="577.17" y2="262.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="591.46" cy="254" r="4.6" fill="#175d83"/>
+<polygon points="577.17,256.40 582.77,262.00 577.17,267.60 571.57,262.00" fill="#a13659"/>
+<text x="469" y="292" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">5</text>
+<text x="508" y="292" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">50</text>
+<line x1="572.47" y1="283.00" x2="572.85" y2="291.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="572.47" cy="283" r="4.6" fill="#175d83"/>
+<polygon points="572.85,285.40 578.45,291.00 572.85,296.60 567.25,291.00" fill="#a13659"/>
+<text x="469" y="321" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">5</text>
+<text x="508" y="321" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">200</text>
+<line x1="665.78" y1="312.00" x2="640.86" y2="320.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="665.78" cy="312" r="4.6" fill="#175d83"/>
+<polygon points="640.86,314.40 646.46,320.00 640.86,325.60 635.26,320.00" fill="#a13659"/>
+<line x1="463.00" y1="330.00" x2="841.00" y2="330.00" stroke="#d9e1e8" stroke-dasharray="none"/>
+<text x="469" y="350" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<text x="508" y="350" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<line x1="618.72" y1="341.00" x2="614.55" y2="349.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="618.72" cy="341" r="4.6" fill="#175d83"/>
+<polygon points="614.55,343.40 620.15,349.00 614.55,354.60 608.95,349.00" fill="#a13659"/>
+<text x="469" y="379" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<text x="508" y="379" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">50</text>
+<line x1="824.15" y1="370.00" x2="598.87" y2="378.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="824.15" cy="370" r="4.6" fill="#175d83"/>
+<polygon points="598.87,372.40 604.47,378.00 598.87,383.60 593.27,378.00" fill="#a13659"/>
+<text x="469" y="408" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">20</text>
+<text x="508" y="408" fill="#182b3b" font-size="14" font-weight="400" text-anchor="start">200</text>
+<line x1="622.43" y1="399.00" x2="570.66" y2="407.00" stroke="#8a98a5" stroke-dasharray="none"/>
+<circle cx="622.43" cy="399" r="4.6" fill="#175d83"/>
+<polygon points="570.66,401.40 576.26,407.00 570.66,412.60 565.06,407.00" fill="#a13659"/>
+<text x="440" y="472" fill="#435466" font-size="14" font-weight="400" text-anchor="middle">Normalized cost (log scale)</text>
+</g>
+</svg>
