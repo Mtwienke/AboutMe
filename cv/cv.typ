@@ -53,6 +53,7 @@ Led OR tutorials, designed practice exercises, and reviewed assignments.
 = Selected projects
 
 - #link("https://github.com/Mtwienke/PowerSim")[*PowerSim*] — Built a research environment for optimal power flow with numerical benchmarks, learned predictions, and physical feasibility checks.
+- #link("https://github.com/Mtwienke/FlyAway")[*FlyAway*] — Automated daily flight searches across 252 combinations of routes and dates. Linked three n8n workflows to schedule searches, send fare alerts, and handle failures.
 - #link("https://github.com/Mtwienke/Mynd")[*Mynd*] — Built a local-first Python tool that turns research PDFs into Obsidian-ready notes with citation links and optional local summaries.
 
 = Leadership
@@ -67,4 +68,5 @@ Built an AIMMS model to assign roughly 40 volunteers to 40 events based on prefe
 = Technical skills
 
 *Programming:* Python, C\#, PowerShell, Java \
+*Automation and APIs:* n8n, FastAPI \
 *Methods:* Optimization, simulation, genetic programming, experimental evaluation

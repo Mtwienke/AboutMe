@@ -18,6 +18,12 @@ I built a research environment to compare learned and numerical approaches to op
 
 [View PowerSim](https://github.com/Mtwienke/PowerSim)
 
+### FlyAway · automated fare alerts with n8n
+
+For my flight home from China to Germany, I had a €350 budget and 252 combinations of airports and dates to check. I built **three linked n8n workflows** around a Python API. Each morning, n8n starts the searches, waits for results, and sends a fare alert, a daily summary, or a warning if the search was incomplete.
+
+[Explore the n8n workflows](https://github.com/Mtwienke/FlyAway/blob/main/docs/workflows.md) · [Try the demo](https://github.com/Mtwienke/FlyAway/blob/main/docs/demo.md) · [View FlyAway](https://github.com/Mtwienke/FlyAway)
+
 ### Mynd · research notes in Markdown
 
 I built a local-first Python tool that turns research PDFs into Obsidian-ready Markdown notes. It looks up paper metadata by DOI, links citations where possible, and can summarize papers with a local model. The resulting notes are ordinary Markdown files.
